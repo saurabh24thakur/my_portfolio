@@ -48,6 +48,22 @@ const certifications = [
     credentialUrl: "#",
     logo: "/hacktoberfest-supercontributer.png", // Add your image path here
   },
+  {
+    title: "Getting Started with Docker",
+    issuer: "SimpliLearn",
+    date: "2026",
+    skills: ["Docker"],
+    credentialUrl: "#",
+    logo: "/Getting_Docker.png", // Add your image path here
+  },
+  {
+    title: "Docker Orchestartion Security and Microservices",
+    issuer: "SimpliLearn",
+    date: "2026",
+    skills: ["Docker","MicroServices"],
+    credentialUrl: "#",
+    logo: "/Docker_security.png", // Add your image path here
+  },
 ]
 
 export function AboutSection() {

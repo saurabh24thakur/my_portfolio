@@ -49,6 +49,20 @@ const projects = [
     githubUrl: "https://github.com/saurabh24thakur/hackhub"
   }
 
+  ,
+  {
+    title: " VigilPay — Real-time Payment Fraud Risk Scoring",
+    description: "Rules-only, explainable fraud risk scoring. No ML — six deterministic rules score each transaction to a clear/review/block decision. Pipeline: API → Redis Streams (consumer group) → batched worker → PostgreSQL → WebSocket dashboard. Load-tested: 1.6M+ events, 0 errors, ~610 events/sec, alert rate 0.71%. Containerized with Kubernetes + KEDA autoscaling manifests. TypeScript monorepo.",
+    image: "/VigilPay.jpg",
+    tags: [ "TypeScript"," Node.js", "Redis Streams", "PostgreSQL", "Next.js", "Docker", "Kubernetes", "KEDA"],
+    category: "Devops",
+    //liveUrl: "https://hackhubfinal.vercel.app/",//
+    githubUrl: "http://github.com/saurabh24thakur/vigilPay"
+  }
+
+  
+  
+
 ]
 
 export function PortfolioSection() {
